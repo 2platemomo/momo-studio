@@ -1,0 +1,222 @@
+{
+  "browser": "Headless Chrome",
+  "modelLoaded": false,
+  "graphics": "CSS glass forms without a mascot or animation scene",
+  "metrics": [
+    {
+      "mascotRemoved": true,
+      "width": 320,
+      "scrollWidth": 305,
+      "navigation": [
+        {
+          "domContentLoaded": 450.80000000074506,
+          "load": 518.1000000014901
+        }
+      ],
+      "resources": [
+        {
+          "name": "/assets/index-B54IJT6p.js",
+          "duration": 16.300000000745058,
+          "transfer": 300
+        },
+        {
+          "name": "/assets/index-BFv3XX4h.css",
+          "duration": 16.199999999254942,
+          "transfer": 300
+        },
+        {
+          "name": "/manifest.webmanifest",
+          "duration": 10.800000000745058,
+          "transfer": 300
+        },
+        {
+          "name": "/mark.svg",
+          "duration": 10.800000000745058,
+          "transfer": 300
+        },
+        {
+          "name": "/mark.svg",
+          "duration": 3.300000000745058,
+          "transfer": 300
+        },
+        {
+          "name": "/mark.svg",
+          "duration": 5.5,
+          "transfer": 300
+        }
+      ]
+    },
+    {
+      "mascotRemoved": true,
+      "width": 390,
+      "scrollWidth": 375,
+      "navigation": [
+        {
+          "domContentLoaded": 450.80000000074506,
+          "load": 518.1000000014901
+        }
+      ],
+      "resources": [
+        {
+          "name": "/assets/index-B54IJT6p.js",
+          "duration": 16.300000000745058,
+          "transfer": 300
+        },
+        {
+          "name": "/assets/index-BFv3XX4h.css",
+          "duration": 16.199999999254942,
+          "transfer": 300
+        },
+        {
+          "name": "/manifest.webmanifest",
+          "duration": 10.800000000745058,
+          "transfer": 300
+        },
+        {
+          "name": "/mark.svg",
+          "duration": 10.800000000745058,
+          "transfer": 300
+        },
+        {
+          "name": "/mark.svg",
+          "duration": 3.300000000745058,
+          "transfer": 300
+        },
+        {
+          "name": "/mark.svg",
+          "duration": 5.5,
+          "transfer": 300
+        }
+      ]
+    },
+    {
+      "mascotRemoved": true,
+      "width": 768,
+      "scrollWidth": 753,
+      "navigation": [
+        {
+          "domContentLoaded": 450.80000000074506,
+          "load": 518.1000000014901
+        }
+      ],
+      "resources": [
+        {
+          "name": "/assets/index-B54IJT6p.js",
+          "duration": 16.300000000745058,
+          "transfer": 300
+        },
+        {
+          "name": "/assets/index-BFv3XX4h.css",
+          "duration": 16.199999999254942,
+          "transfer": 300
+        },
+        {
+          "name": "/manifest.webmanifest",
+          "duration": 10.800000000745058,
+          "transfer": 300
+        },
+        {
+          "name": "/mark.svg",
+          "duration": 10.800000000745058,
+          "transfer": 300
+        },
+        {
+          "name": "/mark.svg",
+          "duration": 3.300000000745058,
+          "transfer": 300
+        },
+        {
+          "name": "/mark.svg",
+          "duration": 5.5,
+          "transfer": 300
+        }
+      ]
+    },
+    {
+      "mascotRemoved": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "navigation": [
+        {
+          "domContentLoaded": 450.80000000074506,
+          "load": 518.1000000014901
+        }
+      ],
+      "resources": [
+        {
+          "name": "/assets/index-B54IJT6p.js",
+          "duration": 16.300000000745058,
+          "transfer": 300
+        },
+        {
+          "name": "/assets/index-BFv3XX4h.css",
+          "duration": 16.199999999254942,
+          "transfer": 300
+        },
+        {
+          "name": "/manifest.webmanifest",
+          "duration": 10.800000000745058,
+          "transfer": 300
+        },
+        {
+          "name": "/mark.svg",
+          "duration": 10.800000000745058,
+          "transfer": 300
+        },
+        {
+          "name": "/mark.svg",
+          "duration": 3.300000000745058,
+          "transfer": 300
+        },
+        {
+          "name": "/mark.svg",
+          "duration": 5.5,
+          "transfer": 300
+        }
+      ]
+    },
+    {
+      "mascotRemoved": true,
+      "width": 1920,
+      "scrollWidth": 1920,
+      "navigation": [
+        {
+          "domContentLoaded": 450.80000000074506,
+          "load": 518.1000000014901
+        }
+      ],
+      "resources": [
+        {
+          "name": "/assets/index-B54IJT6p.js",
+          "duration": 16.300000000745058,
+          "transfer": 300
+        },
+        {
+          "name": "/assets/index-BFv3XX4h.css",
+          "duration": 16.199999999254942,
+          "transfer": 300
+        },
+        {
+          "name": "/manifest.webmanifest",
+          "duration": 10.800000000745058,
+          "transfer": 300
+        },
+        {
+          "name": "/mark.svg",
+          "duration": 10.800000000745058,
+          "transfer": 300
+        },
+        {
+          "name": "/mark.svg",
+          "duration": 3.300000000745058,
+          "transfer": 300
+        },
+        {
+          "name": "/mark.svg",
+          "duration": 5.5,
+          "transfer": 300
+        }
+      ]
+    }
+  ]
+}
