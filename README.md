@@ -7,7 +7,7 @@
   </picture>
 </p>
 
-[![CI](https://github.com/2platemomo/momo-studio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/2platemomo/momo-studio/actions/workflows/ci.yml) · [Live preview](https://momo-studio-2platemomo.pages.dev)
+[![CI](https://github.com/2platemomo/momo-studio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/2platemomo/momo-studio/actions/workflows/ci.yml) · [Live preview](https://momo-tagstudio.pages.dev)
 
 MOMO Studio is a browser-based producer-tag voice and audio workspace by 2platemomo. It combines consent-based voice generation with local audio editing and export.
 
@@ -60,10 +60,10 @@ Browser tests use synthetic audio and require Chrome. They verify UI and API con
 The static client can be deployed to Cloudflare Pages after npm run build. For a direct upload, use Wrangler with dist as the output directory:
 
 ~~~powershell
-npx wrangler pages deploy dist --project-name momo-studio-2platemomo
+npx wrangler pages deploy dist --project-name momo-tagstudio
 ~~~
 
-The live Pages address is https://momo-studio-2platemomo.pages.dev. Cloudflare assigns a unique pages.dev alias when a requested project name is unavailable.
+The live Pages address is https://momo-tagstudio.pages.dev. Cloudflare assigns a unique pages.dev alias when a requested project name is unavailable.
 
 The static site does not include a production Qwen gateway. Do not configure an operator gateway without reviewing authentication, origin restrictions, privacy, abuse handling, and compute costs.
 
