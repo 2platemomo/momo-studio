@@ -36,7 +36,7 @@ npm ci
 npm run dev
 ~~~
 
-Open http://127.0.0.1:5175.
+open https://momo-tagstudio.pages.dev/
 
 ## Verification
 
