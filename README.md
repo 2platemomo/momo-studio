@@ -1,5 +1,7 @@
 # MOMO Studio
 
+[![CI](https://github.com/2platemomo/momo-studio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/2platemomo/momo-studio/actions/workflows/ci.yml) · [Live preview](https://momo-studio-9iu.pages.dev)
+
 MOMO Studio is a browser-based producer-tag voice and audio workspace by 2platemomo. It combines consent-based voice generation with local audio editing and export.
 
 > **Release status:** MOMO Studio v1.0.0 is unreleased and in pre-release validation. A hosted preview does not indicate that voice quality, mobile performance, or production inference has been validated.
@@ -18,7 +20,7 @@ MOMO Studio is a browser-based producer-tag voice and audio workspace by 2platem
 - Node.js 22 or newer and npm.
 - A current browser. WebGPU and user-selected folder access depend on browser and device support.
 - Voice generation requires the relevant model assets. The first use downloads model data only after consent. CPU/WASM uses a smaller model. WebGPU uses the pinned FP32 model.
-- The optional Qwen workflows require a separately managed gateway and local model snapshots. See the Gateway setup in docs/GATEWAY.md.
+- The optional Qwen workflows require a separately managed gateway and local model snapshots. See [Gateway setup](docs/GATEWAY.md).
 
 ## Development
 
@@ -54,16 +56,16 @@ The static client can be deployed to Cloudflare Pages after npm run build. For a
 npx wrangler pages deploy dist --project-name momo-studio
 ~~~
 
-The Cloudflare Pages project name must use lowercase letters, numbers, and hyphens. The expected Pages address for this project name is https://momo-studio.pages.dev.
+The live Pages address is https://momo-studio-9iu.pages.dev. Cloudflare assigns a unique pages.dev alias when a requested project name is unavailable.
 
 The static site does not include a production Qwen gateway. Do not configure an operator gateway without reviewing authentication, origin restrictions, privacy, abuse handling, and compute costs.
 
 ## Privacy and security
 
-Audio editing and take storage run in the browser. Model loading requires user consent. Optional gateway requests send user-provided text and, for authorized cloning, reference audio to the operator-managed endpoint. Review docs/GATEWAY.md before enabling it.
+Audio editing and take storage run in the browser. Model loading requires user consent. Optional gateway requests send user-provided text and, for authorized cloning, reference audio to the operator-managed endpoint. Review [Gateway setup](docs/GATEWAY.md) before enabling it.
 
-Never commit model weights, API tokens, recordings, or generated personal data. See SECURITY.md.
+Never commit model weights, API tokens, recordings, or generated personal data. See the [Security policy](SECURITY.md).
 
 ## Licensing
 
-First-party project code is licensed under the MIT License in LICENSE. Third-party code, runtime assets, models, and voices may have separate terms. See THIRD_PARTY_NOTICES.md and each upstream model's license before use or redistribution.
+First-party project code is licensed under the [MIT License](LICENSE). Third-party code, runtime assets, models, and voices may have separate terms. See [Third-party notices](THIRD_PARTY_NOTICES.md) and each upstream model's license before use or redistribution.
