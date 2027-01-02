@@ -68,6 +68,12 @@
 - npm.cmd audit — PASS, 0 vulnerabilities (last reported from the current lockfile).
 - GitHub Actions for main — PASS on the pre-audit app/docs commit. CI and browser mocks do not substitute for inference acceptance.
 
+## Publication record
+
+- GitHub main includes the tested V1 branding commit 08418e1. CI completed successfully for that commit: https://github.com/2platemomo/momo-studio/actions/runs/53261359652.
+- Cloudflare Pages deployment 7de344b8 is live at https://momo-tagstudio.pages.dev. The deployment-specific URL is https://7de344b8.momo-tagstudio.pages.dev.
+- Both URLs returned HTTP 200 after deployment and served the V1 JavaScript bundle containing the supplied logo path and MOMO Studio V1 heading.
+- This publication remains a static preview. The release status is PARTIAL / BLOCKED until the pending inference, voice-quality, licensing and feature gates are satisfied.
 ## Pending evidence and release blockers
 
 - No authorized real-model inference or native listening evidence for Kokoro, Qwen, or Chatterbox.
