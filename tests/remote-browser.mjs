@@ -30,7 +30,7 @@ try {
   const evalJS=async expression=>{const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw new Error((r.exceptionDetails.exception?.description||r.exceptionDetails.text));return r.result.value;};
   await call('Runtime.enable');await call('Page.enable');
   for(let i=0;i<100;i++){if(await evalJS("!!document.querySelector('#generate')"))break;await sleep(100);}
-  assert.equal(await evalJS("document.querySelector('h1').textContent"),'Producer studio');
+  assert.equal(await evalJS("document.querySelector('h1').textContent"),'Producer tag studio');
   await evalJS("document.querySelector('[data-page=Settings]').click();document.querySelector('#gatewayToken').value='aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa';document.querySelector('#connectGateway').click()");
   for(let i=0;i<100;i++){if(await evalJS("document.querySelector('#gatewayStatus').textContent.startsWith('Connected')"))break;await sleep(100);}
   assert.equal(await evalJS("document.querySelector('#gatewayStatus').textContent.startsWith('Connected')"),true);

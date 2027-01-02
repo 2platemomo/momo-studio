@@ -11,7 +11,7 @@ export function initAppearance(){
     el.onchange=()=>{apply(el.value);try{localStorage.setItem(key,el.value);}catch{}};
   }
   const theme=document.getElementById('theme'),media=matchMedia('(prefers-color-scheme: dark)');
-  if(/Mac|iPhone|iPad/.test(navigator.platform||''))theme.value='system';else theme.value='pearl';
+  if(/Mac|iPhone|iPad/.test(navigator.platform||''))theme.value='system';else theme.value='night';
   const applyTheme=v=>document.documentElement.dataset.theme=v==='system'?(media.matches?'night':'pearl'):v;
   media.addEventListener('change',()=>{if(theme.value==='system')applyTheme('system');});
   restore('theme','momo-theme',applyTheme);

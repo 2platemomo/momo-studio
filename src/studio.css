@@ -84,3 +84,25 @@ button,input,select,textarea{accent-color:var(--red)}
 [data-theme=night] .glass-orbit{background:radial-gradient(ellipse at 72% 28%,#8b728a 0,#65516d 37%,#34303c 100%)}
 @media(max-width:690px){.glass-orbit{height:105px}}
 @media(prefers-reduced-motion:reduce){.glass-orbit>*{transition:none!important}}
+
+:root[data-theme=night]{--paper:#100d17;--card:#191521;--ink:#f7f3fa;--muted:#b8b1c3;--line:#393243;--red:#f04454;--darkred:#ff8790;--lav:#302638;--pearl:#241f2b;color-scheme:dark;background:var(--paper)}
+[data-theme=night] body,[data-theme=night] main{background:var(--paper);color:var(--ink)}
+[data-theme=night] aside{background:#15111c;border-color:var(--line)}
+[data-theme=night] .top .badge,[data-theme=night] .card,[data-theme=night] .inspector-panel{background:var(--card);border-color:var(--line);color:var(--ink)}
+[data-theme=night] .navbtn{color:var(--muted)}
+[data-theme=night] .navbtn.active,[data-theme=night] .mode.selected,[data-theme=night] .pill.selected{background:#3b202a;border-color:#77313c;color:#ffd6d9}
+[data-theme=night] .navbtn:hover:not(.active),[data-theme=night] .secondary:hover,[data-theme=night] .quiet:hover{background:#292331;color:var(--ink)}
+[data-theme=night] .mode,[data-theme=night] .empty,[data-theme=night] .desk-panel .empty,[data-theme=night] .wave{background:#211c28;border-color:var(--line)}
+[data-theme=night] .field textarea,[data-theme=night] .field select,[data-theme=night] .field input:not([type=range]),[data-theme=night] select,[data-theme=night] dialog{background:#211c28;border-color:#484052;color:var(--ink)}
+[data-theme=night] .field textarea::placeholder,[data-theme=night] .field input::placeholder{color:#92899e}
+[data-theme=night] .secondary,[data-theme=night] .pill{background:#211c28;border-color:#484052;color:var(--ink)}
+[data-theme=night] .status,[data-theme=night] .step,[data-theme=night] .eyebrow{color:var(--darkred)}
+[data-theme=night] .hero{background:linear-gradient(115deg,#241b2b,#32202a 62%,#241c2b);border-color:#463247}
+[data-theme=night] .hero p{color:#c7bdce}
+[data-theme=night] .transport{background:#17131e;border-color:var(--line);color:var(--ink)}
+[data-theme=night] .voicecard{background:#1e1925;border-color:var(--line)}
+[data-theme=night] .skip-link{background:var(--card);color:var(--ink)}
+[data-theme=night] :focus-visible{outline-color:#ff8790}
+.brand img.brand-logo{width:144px;height:40px;object-fit:cover;object-position:center 31%}
+@media(max-width:690px){.brand img.brand-logo{width:132px;height:34px;object-position:center 31%}.primary,.secondary,.quiet{min-height:42px}}
+@media(prefers-reduced-motion:reduce){[data-theme=night] *{scroll-behavior:auto!important}}

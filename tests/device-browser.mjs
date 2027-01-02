@@ -27,7 +27,7 @@ try {
   await call('Runtime.enable');await call('Page.enable');
   await call('Storage.clearDataForOrigin',{origin:'http://127.0.0.1:5185',storageTypes:'local_storage'});await call('Page.reload');await sleep(700);
   for(let i=0;i<100;i++){if(await evalJS("!!document.querySelector('#generate')"))break;await sleep(100);}
-  assert.equal(await evalJS("document.querySelector('h1').textContent"),'Producer studio');
+  assert.equal(await evalJS("document.querySelector('h1').textContent"),'Producer tag studio');
 
   await call('Emulation.setEmulatedMedia',{features:[{name:'prefers-color-scheme',value:'dark'}]});
   await call('Page.addScriptToEvaluateOnNewDocument',{source: `

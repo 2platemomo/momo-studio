@@ -5,13 +5,13 @@ export function enhanceStudio(){
   const skip=document.createElement('a');skip.className='skip-link';skip.href='#main-content';skip.textContent='Skip to workspace';document.body.prepend(skip);
   const studio=document.querySelector('#Studio');
   const hero=studio.querySelector('.hero');
-  hero.outerHTML='<header class="studio-heading"><div><div class="eyebrow">MOMO / Producer workspace</div><h1>Producer studio</h1><p>Write a tag, cast a voice, and shape the final take.</p></div><span class="session-label"><span class="dot"></span> Studio session</span></header>';
+  hero.outerHTML='<header class="studio-heading"><div><div class="eyebrow">MOMO Studio V1</div><h1>Producer tag studio</h1><p>Write your tag, choose a voice, then shape and export the take.</p></div><span class="session-label"><span class="dot"></span> Browser-local &middot; no account</span></header>';
   const [generator,desk]=studio.querySelectorAll(':scope > .card');
   generator.classList.add('generator-panel');desk.classList.add('desk-panel');
   const workspace=document.createElement('div');workspace.className='studio-workspace';
   const editor=document.createElement('div');editor.className='editor-column';
-  const inspector=document.createElement('section');inspector.className='inspector-panel';inspector.setAttribute('aria-label','Voice controls');
-  inspector.innerHTML='<div class="glass-orbit" aria-hidden="true"><span></span><span></span><span></span></div><div class="inspector-content"><div class="panel-title"><h2>Voice controls</h2><span class="step">CAST</span></div><p class="sub">Choose a preset voice and delivery pace.</p><div id="inspectorFields"></div><div class="inspector-note"><strong>Local voice engine</strong><span>Kokoro · English presets</span><span>Voice quality requires listening validation.</span></div></div>';
+  const inspector=document.createElement('section');inspector.className='inspector-panel';inspector.setAttribute('aria-label','Voice & delivery');
+  inspector.innerHTML='<div class="inspector-content"><div class="panel-title"><h2>Voice &amp; delivery</h2><span class="step">SETUP</span></div><p class="sub">Choose a preset voice and delivery pace.</p><div id="inspectorFields"></div><div class="inspector-note"><strong>Local voice engine</strong><span>Kokoro · English presets</span><span>Voice quality requires listening validation.</span></div></div>';
   studio.append(workspace);workspace.append(editor,inspector);editor.append(generator,desk);
   const row=generator.querySelector('.row');inspector.querySelector('#inspectorFields').append(row);
   const settings=document.querySelector('#Settings .card');

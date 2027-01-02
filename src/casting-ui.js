@@ -4,7 +4,7 @@ export function initCasting({getMode,run}){
   const $=id=>document.getElementById(id),dev=import.meta.env.DEV;
   const settings=document.querySelector('#Settings .card');
   const config=document.createElement('div');config.className='remote-config';
-  config.innerHTML=dev?'<h3>Expressive compute</h3><p class="sub">Connect an operator-configured gateway. Tokens stay in memory for this session.</p><div class="field"><label for="gatewayToken">Gateway token</label><input id="gatewayToken" type="password" autocomplete="off"></div><div class="actions"><button class="secondary" id="connectGateway">Connect gateway</button><button class="quiet" id="disconnectGateway">Disconnect</button></div><p id="gatewayStatus" role="status" class="notice">Disconnected</p>':'<h3>Expressive compute</h3><p class="sub">Remote gateway is available in the local development workspace.</p>';
+  config.innerHTML=dev?'<h3>Expressive compute</h3><p class="sub">Connect an operator-configured gateway. Tokens stay in memory for this session.</p><div class="field"><label for="gatewayToken">Gateway token</label><input id="gatewayToken" type="password" autocomplete="off"></div><div class="actions"><button class="secondary" id="connectGateway">Connect gateway</button><button class="quiet" id="disconnectGateway">Disconnect</button></div><p id="gatewayStatus" role="status" class="notice">Disconnected</p>':'<h3>Advanced voice engines</h3><p class="sub">Voice Design and Voice Clone are not configured for this public preview.</p>';
   settings.append(config);
   const inspector=document.createElement('div');inspector.id='remoteInspector';inspector.hidden=true;
   inspector.innerHTML='<div class="field"><label for="remoteSpeaker">Speaker</label><select id="remoteSpeaker"></select></div><div class="field"><label for="language">Language</label><select id="language"></select></div>';
@@ -55,7 +55,7 @@ export function initCasting({getMode,run}){
     advanced.hidden=mode!=='actor';intensity.hidden=mode==='clone';
     $('directionField').hidden=mode==='clone';$('instructionField').hidden=mode==='clone';$('referenceFields').hidden=mode!=='clone';
     for(const key of ['design','clone']){
-      const b=document.querySelector('[data-mode="'+key+'"]');b.disabled=!cap?.modes.includes(key);b.querySelector('small').textContent=b.disabled?'Compute required':'Remote model';
+      const b=document.querySelector('[data-mode="'+key+'"]');b.disabled=!cap?.modes.includes(key);b.querySelector('small').textContent=b.disabled?'Not configured':'Remote model';
     }
     const actor=document.querySelector('[data-mode="actor"] small');actor.textContent=cap?.modes.includes('actor')?'Expressive model':'Voice effects';
     document.querySelector('.inspector-note strong').textContent=remote?'Expressive engine':'Local voice engine';

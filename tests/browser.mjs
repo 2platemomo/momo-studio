@@ -25,9 +25,12 @@ try {
   const call=(method,params={})=>new Promise((resolve,reject)=>{const n=++id;pending.set(n,{resolve,reject});ws.send(JSON.stringify({id:n,method,params}));});
   const evalJS=async expression=>{const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw new Error((r.exceptionDetails.exception?.description||r.exceptionDetails.text));return r.result.value;};
   await call('Runtime.enable');await call('Page.enable');
+  await call('Storage.clearDataForOrigin',{origin:'http://127.0.0.1:5185',storageTypes:'local_storage'});await call('Page.reload');await sleep(700);
   for(let i=0;i<100;i++){if(await evalJS("!!document.querySelector('#generate')"))break;await sleep(100);}
-  assert.equal(await evalJS("document.querySelector('h1').textContent"),'Producer studio');
-  assert.equal(await evalJS("document.querySelector('#inspectorFields').parentElement.querySelector('h2').textContent"),'Voice controls');
+  assert.equal(await evalJS("document.querySelector('h1').textContent"),'Producer tag studio');
+  assert.equal(await evalJS("document.documentElement.dataset.theme"),'night');
+  assert.equal(await evalJS("document.querySelector('.brand-logo').getAttribute('src')"),'/brand/momo-studio-logo-red-white.png');
+  assert.equal(await evalJS("document.querySelector('#inspectorFields').parentElement.querySelector('h2').textContent"),'Voice & delivery');
   const workerUrl='/assets/'+(await readdir('dist/assets')).find(n=>n.startsWith('inference.worker-'));
   const workerCheck=await evalJS("(async()=>{return await new Promise((resolve,reject)=>{const w=new Worker("+JSON.stringify(workerUrl)+",{type:'module'});w.onmessage=e=>{w.terminate();resolve(e.data.type==='error')};w.onerror=e=>{w.terminate();reject(new Error(e.message))};w.postMessage({type:'invalid'})})})()");
   assert.equal(workerCheck,true);
